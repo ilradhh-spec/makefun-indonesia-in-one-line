@@ -9,12 +9,13 @@ Running this program prints Indonesia in a single line: the scale
 first (280 million people, 17,000 islands, 700 languages), then the
 glue — "Sudah makan?" ("Have you eaten?"), the question Indonesians
 ask instead of "how are you", the way care is expressed across the
-whole archipelago.
+whole archipelago. Final polish: "one question", not "one phrase" —
+"Sudah makan?" is a question, and naming it as one sets up the quote.
 """
 
 LINE = (
     "280 million people, 17,000 islands, 700 languages \u2014 and one "
-    "phrase that holds it all together: 'Sudah makan?'"
+    "question that holds it all together: 'Sudah makan?'"
 )
 
 
